@@ -2,6 +2,8 @@
 
 ![LightGenBench assets with their emission on](docs/assets/hero_on.jpg)
 
+**3DV 2027**
+
 [Dongchen Yang](https://www.sfu.ca/~dya78/), [Xingguang Yan](https://yanxg.art/), [Manolis Savva](https://msavva.github.io/) \
 Simon Fraser University
 
@@ -146,11 +148,11 @@ The two shapes in `data/lightgenbench_sample/` are under [CC BY 4.0](https://cre
 
 ## Citation
 ```
-@article{lightgenbench2026,
-  title   = {LightGenBench: A Benchmark for 3D Emission Generation},
-  author  = {Yang, Dongchen and Yan, Xingguang and Savva, Manolis},
-  journal = {arXiv preprint arXiv:2610.39038},
-  year    = {2026}
+@inproceedings{lightgenbench2027,
+  title     = {LightGenBench: A Benchmark for 3D Emission Generation},
+  author    = {Yang, Dongchen and Yan, Xingguang and Savva, Manolis},
+  booktitle = {International Conference on 3D Vision (3DV)},
+  year      = {2027}
 }
 ```
 
