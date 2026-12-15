@@ -1,8 +1,8 @@
 # LightGenBench: A Benchmark for 3D Emission Generation
 
-![LightGenBench assets with their emission on](docs/assets/hero_on.jpg)
-
 **3DV 2027**
+
+![LightGenBench assets with their emission on](docs/assets/hero_on.jpg)
 
 [Dongchen Yang](https://www.sfu.ca/~dya78/), [Xingguang Yan](https://yanxg.art/), [Manolis Savva](https://msavva.github.io/) \
 Simon Fraser University
